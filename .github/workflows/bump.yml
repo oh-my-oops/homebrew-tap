@@ -1,0 +1,27 @@
+name: Bump casks
+
+# Checks every few hours whether a project published a new release and, if so, moves its cask
+# to that version. Users then get it with `brew upgrade`.
+on:
+  schedule:
+    - cron: "17 */3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  bump:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - id: bump
+        run: scripts/bump.sh
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - if: steps.bump.outputs.changed == '1'
+        run: |
+          git config user.name "oh-my-oops-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Bump casks to latest releases"
+          git push
