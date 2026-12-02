@@ -21,8 +21,9 @@ brew upgrade
 |---|---|---|
 | `velox` | Velox Desktop — app for the self-hosted media server | [oh-my-oops/Velox](https://github.com/oh-my-oops/Velox) |
 | `autosync` | AutoSync — clipboard sync and file sending between your devices | [oh-my-oops/auto-sync](https://github.com/oh-my-oops/auto-sync) |
+| `shotr` | shotr — screenshot beautifier: capture, annotate, redact, export | [oh-my-oops/shotr](https://github.com/oh-my-oops/shotr) |
 
-Apps are Apple Silicon builds, signed ad-hoc (not notarized by Apple). The cask removes macOS's
+Apps are Apple Silicon builds (shotr is universal: Intel too), signed ad-hoc (not notarized by Apple). The cask removes macOS's
 quarantine flag after install so the app opens normally.
 
 ## Maintainers
