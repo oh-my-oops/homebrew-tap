@@ -4,7 +4,7 @@ cask "autosync" do
 
   url "https://github.com/oh-my-oops/auto-sync/releases/download/v#{version}/AutoSync-v#{version}-macos-arm64.zip"
   name "AutoSync"
-  desc "Sync clipboard and send files between your Mac, Linux, Windows and Android devices"
+  desc "Sync clipboard and send files between your devices"
   homepage "https://github.com/oh-my-oops/auto-sync"
 
   livecheck do
