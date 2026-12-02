@@ -6,6 +6,7 @@ macOS apps from [oh my oops!](https://ohmyoops.org), installed and updated with 
 
 ```sh
 brew tap oh-my-oops/tap
+brew trust oh-my-oops/tap      # Homebrew 7+ only loads taps you trust
 brew install --cask velox      # Velox Desktop
 ```
 
