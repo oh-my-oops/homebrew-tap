@@ -13,14 +13,14 @@ cask "velox" do
   end
 
   depends_on arch: :arm64
-  depends_on macos: :big_sur
+  depends_on :macos
 
   app "Velox Desktop.app"
 
   # The app is ad-hoc signed, not notarized: without this Gatekeeper refuses to open it.
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "#{appdir}/Velox Desktop.app"]
+  postflight_steps do
+    run "/usr/bin/xattr",
+        args: ["-dr", "com.apple.quarantine", "{{appdir}}/Velox Desktop.app"]
   end
 
   zap trash: [
