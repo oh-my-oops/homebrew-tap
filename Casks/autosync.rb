@@ -1,6 +1,6 @@
 cask "autosync" do
-  version "0.2.0"
-  sha256 "55e566cf83daccf5f33a6132d2e684157b534c13a149571e8b7d0b588f03ccda"
+  version "0.2.2"
+  sha256 "cce411f827318e9bb3970b4df852f1b8b6c80582d065148256c103a6f4b108ce"
 
   url "https://github.com/oh-my-oops/auto-sync/releases/download/v#{version}/AutoSync-v#{version}-macos-arm64.zip"
   name "AutoSync"
