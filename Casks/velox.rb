@@ -1,6 +1,6 @@
 cask "velox" do
-  version "0.4.0"
-  sha256 "ab87ae191cd6c37ad10030ecb9290d2b2190841b8ac2d9d2c9a9e98b9ae9d50e"
+  version "0.4.1"
+  sha256 "7b6327c14db5a9774f300045461b72887707055cd227467fd8987b2a39a98271"
 
   url "https://github.com/oh-my-oops/Velox/releases/download/v#{version}/velox-desktop_#{version}_aarch64.dmg"
   name "Velox Desktop"
