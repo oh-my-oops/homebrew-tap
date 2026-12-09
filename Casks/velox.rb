@@ -23,11 +23,18 @@ cask "velox" do
         args: ["-dr", "com.apple.quarantine", "{{appdir}}/Velox Desktop.app"]
   end
 
+  # org.ohmyoops.velox.desktop since 0.3.0, com.velox.desktop before.
   zap trash: [
     "~/Library/Application Support/com.velox.desktop",
+    "~/Library/Application Support/org.ohmyoops.velox.desktop",
     "~/Library/Caches/com.velox.desktop",
+    "~/Library/Caches/org.ohmyoops.velox.desktop",
     "~/Library/Preferences/com.velox.desktop.plist",
+    "~/Library/Preferences/org.ohmyoops.velox.desktop.plist",
     "~/Library/Saved Application State/com.velox.desktop.savedState",
+    "~/Library/Saved Application State/org.ohmyoops.velox.desktop.savedState",
     "~/Library/WebKit/com.velox.desktop",
+    "~/Library/WebKit/org.ohmyoops.velox.desktop",
+    "~/Library/WebKit/velox-desktop",
   ]
 end
